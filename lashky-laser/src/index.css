@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: #F7F3EC;
+  --color-char: #1C1B19;
+  --color-char-soft: #33312D;
+  --color-copper: #C97B3D;
+  --color-copper-glow: #E4A05F;
+  --color-line: #D8CFC0;
+  --color-ok: #4F7A5C;
+  --color-err: #B4483A;
+}
+
+/* Custom styles for print sheets */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #print-area, #print-area * {
+    visibility: visible;
+  }
+  #print-area {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: white;
+    color: black;
+  }
+}
+
